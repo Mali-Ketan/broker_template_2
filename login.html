@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Account Login | {{broker}}</title>
+<meta name="description" content="Existing customers can log in to view details of policies arranged through us and claim updates shared by the insurer. For access help, contact our team.">
+<meta name="keywords" content="customer account, policy details, claim status, insurance broker, policy support">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.example.com/login.html">
+<meta property="og:title" content="Customer Account Login">
+<meta property="og:description" content="Existing customers can log in to view details of policies arranged through us and claim updates shared by the insurer. For access help, contact our team.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/bootstrap.min.css">
+<link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="assets/vendor/aos.css">
+<link rel="stylesheet" href="assets/vendor/swiper-bundle.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/config.js"></script>
+<script src="assets/js/theme.js"></script>
+
+</head>
+<body data-page="login">
+<div id="site-header"></div>
+<main id="main">
+
+<div class="auth-wrap">
+  <div class="auth-side"><div class="hero-bg"><div class="blob blob-1"></div></div>
+    <div class="position-relative"><span class="section-eyebrow" data-aos="fade-right">Customer Account</span><h2 data-aos="fade-right" data-aos-delay="100">Your Policies in One Place</h2><p class="fs-5" data-aos="fade-right" data-aos-delay="150">View the policies arranged through us, check claim updates shared by the insurer and reach our policy support team from one account.</p></div>
+    <ul class="feature-list position-relative"><li data-aos="fade-right" data-aos-delay="200"><i class="fa-solid fa-check"></i> Policies arranged through us</li><li data-aos="fade-right" data-aos-delay="250"><i class="fa-solid fa-check"></i> Policy documents issued by the insurer</li><li data-aos="fade-right" data-aos-delay="300"><i class="fa-solid fa-check"></i> Claim status as shared by the insurer</li><li data-aos="fade-right" data-aos-delay="350"><i class="fa-solid fa-check"></i> Renewal reminders before expiry</li></ul>
+  </div>
+  <div class="auth-form"><div class="auth-card" data-aos="zoom-in" data-aos-delay="100" data-aos-duration="700">
+    <h1 class="h2 mb-2">Customer Login</h1><p class="text-muted mb-4">Enter your registered mobile number to receive a one-time password (OTP).</p>
+    <form id="otpRequestForm" novalidate>
+      <label class="form-label" for="loginMobile">Mobile number</label>
+      <div class="input-group mb-3"><span class="input-group-text" style="border-radius:var(--radius-sm) 0 0 var(--radius-sm);border:1.5px solid var(--border)">+91</span><input class="form-control form-control-lg" id="loginMobile" inputmode="numeric" pattern="^[6-9][0-9]{9}$" placeholder="10-digit mobile number" required style="border-radius:0 var(--radius-sm) var(--radius-sm) 0"><div class="invalid-feedback">Enter a valid 10-digit mobile number.</div></div>
+      <button class="btn btn-primary btn-lg w-100" type="submit"><span class="btn-text">Send OTP</span></button>
+      <div class="auth-divider">or log in with email</div>
+      <div class="mb-3"><label class="form-label" for="loginEmail">Email address</label><input class="form-control" id="loginEmail" type="email" placeholder="Your registered email address"></div>
+      <div class="mb-3"><label class="form-label" for="loginPass">Password</label><input class="form-control" id="loginPass" type="password" placeholder="••••••••"></div>
+      <a class="btn btn-outline w-100" href="policy-support.html">Log In</a>
+      <p class="text-center small text-muted mt-4 mb-0">New customer? <a href="register.html">Create a customer account</a></p>
+    </form>
+    <form id="otpVerifyForm" class="d-none" novalidate>
+      <button type="button" class="btn btn-link p-0 mb-3 text-muted" id="otpBack"><i class="fa-solid fa-arrow-left me-1"></i> Change number</button>
+      <h2 class="h4">Enter OTP</h2><p class="text-muted">We have sent a 6-digit one-time password to <strong id="otpMobile"></strong>.</p>
+      <div class="otp-inputs my-4"><input class="form-control" inputmode="numeric" maxlength="1" aria-label="OTP digit 1"><input class="form-control" inputmode="numeric" maxlength="1" aria-label="OTP digit 2"><input class="form-control" inputmode="numeric" maxlength="1" aria-label="OTP digit 3"><input class="form-control" inputmode="numeric" maxlength="1" aria-label="OTP digit 4"><input class="form-control" inputmode="numeric" maxlength="1" aria-label="OTP digit 5"><input class="form-control" inputmode="numeric" maxlength="1" aria-label="OTP digit 6"></div>
+      <button class="btn btn-primary btn-lg w-100" type="submit"><span class="btn-text">Verify &amp; Log In</span></button>
+      <div class="form-status" role="status" aria-live="polite"></div>
+      <div class="text-center mt-3"><button type="button" class="btn btn-link btn-sm" id="resendOtp" disabled>Resend OTP in 30s</button></div>
+    </form>
+  </div></div>
+</div>
+
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/aos.js"></script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/swiper-bundle.min.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/components.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

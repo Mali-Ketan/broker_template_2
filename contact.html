@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | {{broker}}</title>
+  <meta name="description"
+    content="Contact our insurance advisors by phone, WhatsApp, email or the enquiry form for guidance on cover, policy servicing, renewals and claim support.">
+  <meta name="keywords"
+    content="contact insurance broker, insurance advisor callback, insurance enquiry form, claim support contact, policy support contact">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.example.com/contact.html">
+  <meta property="og:title" content="Contact Us">
+  <meta property="og:description"
+    content="Contact our insurance advisors by phone, WhatsApp, email or the enquiry form for guidance on cover, policy servicing, renewals and claim support.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/vendor/aos.css">
+  <link rel="stylesheet" href="assets/vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/theme.js"></script>
+</head>
+
+<body>
+  <div id="site-header"></div>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="hero-bg">
+        <div class="grid"></div>
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+      </div>
+      <div class="container position-relative">
+        <nav aria-label="breadcrumb" data-aos="fade-down">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Contact Us</li>
+          </ol>
+        </nav>
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="hero-badge" data-aos="fade-up"><span class="dot"><i class="fa-solid fa-check"></i></span>
+              Advisor Support
+              &middot; Phone, WhatsApp &amp; Email</span>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">Contact Us: <em>Talk to Our Insurance
+                Advisors</em></h1>
+            <p class="hero-text" data-aos="fade-up" data-aos-delay="200">Have a question about choosing cover, an
+              existing policy, a renewal or a claim? Reach
+              our advisors and support team by phone, WhatsApp, email or the enquiry form below.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4" data-aos="fade-up" data-aos-delay="250">
+              <a class="btn btn-primary btn-lg" href="all-insurance.html">Explore All Insurance <span
+                  class="btn-icon"><i class="fa-solid fa-arrow-right"></i></span></a>
+              <button class="btn btn-outline btn-lg" data-bs-toggle="modal" data-bs-target="#callbackModal"><i
+                  class="fa-solid fa-headset"></i> Talk to an Advisor</button>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-img-box" data-aos="fade-left" data-aos-delay="150" data-aos-duration="800">
+              <img class="img-fluid" src="assets/images/hero/contact.png"
+                alt="Customer contacting an insurance advisor for guidance" width="640" height="420" loading="eager"
+                decoding="async">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-4 mb-5">
+          <div class="col-md-6 col-lg-3" data-aos="fade-up">
+            <a class="card-base contact-card" data-contact="phone" data-keep-text href="#">
+              <span class="cc-icon"><i class="fa-solid fa-phone"></i></span>
+              <div>
+                <h4>Call Us</h4>
+                <p><span data-contact="phone"></span></p>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <a class="card-base contact-card" data-contact="whatsapp" data-keep-text href="#" target="_blank"
+              rel="noopener">
+              <span class="cc-icon" style="background:rgba(37,211,102,.14);color:#128c4a"><i
+                  class="fa-brands fa-whatsapp"></i></span>
+              <div>
+                <h4>WhatsApp</h4>
+                <p>Chat with an advisor</p>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <a class="card-base contact-card" data-contact="email" data-keep-text href="#">
+              <span class="cc-icon"><i class="fa-solid fa-envelope"></i></span>
+              <div>
+                <h4>Email Us</h4>
+                <p><span data-contact="email"></span></p>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="card-base contact-card">
+              <span class="cc-icon"><i class="fa-solid fa-clock"></i></span>
+              <div>
+                <h4>Working Hours</h4>
+                <p><span data-contact="hours"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <form class="js-form card-base p-4 p-lg-5" data-api="submitContact"
+              data-success="Thank you. Your enquiry has been received and an advisor will contact you during working hours."
+              novalidate data-aos="fade-up" data-aos-duration="700">
+              <h3 class="mb-4" data-aos="fade-up" data-aos-delay="100">Send Us an Enquiry</h3>
+              <div class="row g-3">
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="150">
+                  <label class="form-label" for="ctName">Full Name</label>
+                  <input class="form-control" id="ctName" name="name" placeholder="Your full name" required>
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="150">
+                  <label class="form-label" for="ctMobile">Mobile Number</label>
+                  <input class="form-control" id="ctMobile" name="mobile" inputmode="numeric" pattern="^[6-9][0-9]{9}$"
+                    placeholder="10-digit mobile number" required>
+                  <div class="invalid-feedback">Please enter a valid 10-digit mobile number.</div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                  <label class="form-label" for="ctEmail">Email Address</label>
+                  <input class="form-control" id="ctEmail" name="email" type="email" placeholder="name@example.com"
+                    required>
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                  <label class="form-label" for="ctCat">Enquiry About</label>
+                  <select class="form-select" id="ctCat" name="category" required>
+                    <option value="">Select a topic</option>
+                    <option>Health Insurance</option>
+                    <option>Motor Insurance</option>
+                    <option>Life / Term Insurance</option>
+                    <option>SME &amp; Commercial Insurance</option>
+                    <option>Claims, Policy Servicing or Renewal</option>
+                    <option>Travel, Home, Careers or Other</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a topic.</div>
+                </div>
+                <div class="col-12" data-aos="fade-up" data-aos-delay="250">
+                  <label class="form-label" for="ctMsg">Your Message</label>
+                  <textarea class="form-control" id="ctMsg" name="message" rows="5"
+                    placeholder="Briefly describe what you need help with. Please do not include medical or payment details."
+                    required></textarea>
+                  <div class="invalid-feedback">Please enter your message.</div>
+                </div>
+              </div>
+              <button class="btn btn-primary btn-lg mt-4" type="submit" data-aos="fade-up" data-aos-delay="300"><span
+                  class="btn-text">Send Enquiry</span> <span class="btn-icon"><i
+                    class="fa-solid fa-paper-plane"></i></span></button>
+              <div class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="card-base p-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+              <div class="icon-box mb-3"><span class="ib-icon"><i class="fa-solid fa-location-dot"></i></span></div>
+              <h4>Our Office</h4>
+              <p class="text-muted"><span data-contact="address"></span></p>
+              <div class="small text-muted mt-2"><i class="fa-solid fa-certificate me-1 text-primary"></i>
+                IRDAI-registered Direct Broker &middot; Reg. No. [IRDAI Registration No.]</div>
+            </div>
+            <div id="mapFrame" data-aos="fade-up" data-aos-delay="150" data-aos-duration="800">
+              <div class="map-placeholder">
+                <div><i class="fa-solid fa-map-location-dot fs-1 mb-2 d-block text-primary"></i>Visit us at the
+                  office address above, or reach us by phone, WhatsApp or email.</div>
+              </div>
+            </div>
+            <div class="card-base panel-card panel-dark mt-4" data-aos="fade-up" data-aos-delay="200">
+              <h3 class="h5">Prefer a callback?</h3>
+              <p class="mb-3 text-white-50">Choose a convenient time and one of our advisors will call you back during
+                working hours.</p>
+              <button class="btn btn-light align-self-start" data-bs-toggle="modal"
+                data-bs-target="#callbackModal">Request a Callback <span class="btn-icon"><i
+                    class="fa-solid fa-arrow-right"></i></span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-head text-center">
+          <span class="section-eyebrow" data-aos="fade-up">What to Expect</span>
+          <h2 class="section-title center" data-aos="fade-up" data-aos-delay="100">What Happens When You Reach Out?</h2>
+          <p class="section-subtitle" data-aos="fade-up" data-aos-delay="150">A simple, respectful process from your
+            first message to the guidance you need.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="fade-up">
+            <div class="card-base p-4 text-start h-100">
+              <div class="icon-box mx-auto mb-3"><span class="ib-icon"><i class="fa-solid fa-bolt"></i></span></div>
+              <h5>Prompt Acknowledgement</h5>
+              <p class="text-muted small mb-0">We aim to acknowledge messages received during working hours promptly
+                and route them to the advisor or support team member suited to your query.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="card-base p-4 text-start h-100">
+              <div class="icon-box mx-auto mb-3"><span class="ib-icon"><i class="fa-solid fa-user-shield"></i></span>
+              </div>
+              <h5>Respect for Your Privacy</h5>
+              <p class="text-muted small mb-0">We use your contact details to respond to your enquiry, as described in
+                our <a href="privacy-policy.html">Privacy Policy</a>. There is no pressure to buy.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-base p-4 text-start h-100">
+              <div class="icon-box mx-auto mb-3"><span class="ib-icon"><i class="fa-solid fa-scale-balanced"></i></span>
+              </div>
+              <h5>On the Customer's Side</h5>
+              <p class="text-muted small mb-0">As a direct insurance broker, we work on behalf of the customer.
+                Insurers underwrite policies and decide claims; we guide and support you.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos.js"></script>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/swiper-bundle.min.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
